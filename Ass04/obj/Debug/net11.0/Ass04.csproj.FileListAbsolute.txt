@@ -1,0 +1,16 @@
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\bin\Debug\net11.0\Ass04.exe
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\bin\Debug\net11.0\Ass04.deps.json
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\bin\Debug\net11.0\Ass04.runtimeconfig.json
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\bin\Debug\net11.0\Ass04.runtimeconfig.dev.json
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\bin\Debug\net11.0\Ass04.dll
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\bin\Debug\net11.0\Ass04.pdb
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\Ass04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\Ass04.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\Ass04.AssemblyInfo.cs
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\Ass04.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\Ass04.dll
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\refint\Ass04.dll
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\Ass04.pdb
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\Ass04.genruntimeconfig.cache
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\ref\Ass04.dll
+C:\Users\USER\Downloads\CS34204_Ch04\New folder\Ass04\obj\Debug\net11.0\Ass04.csproj.Up2Date
